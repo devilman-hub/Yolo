@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Gato', 'Perro', 'Persona']
+
+roboflow:
+  workspace: proyecto-1jupf
+  project: my-first-project-fs2jj
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/proyecto-1jupf/my-first-project-fs2jj/dataset/3
